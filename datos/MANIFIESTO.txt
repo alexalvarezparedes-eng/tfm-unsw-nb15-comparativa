@@ -1,0 +1,16 @@
+Manifiesto de los datos de entrada (UNSW-NB15, particiones oficiales)
+
+Los ficheros de datos no se redistribuyen en este repositorio. Su uso está sujeto a las condiciones de la
+distribución original (UNSW Sydney), que exige citar las publicaciones de sus autores (Moustafa y Slay, 2015, 2016).
+
+Fuente oficial:  https://research.unsw.edu.au/projects/unsw-nb15-dataset
+Copia utilizada: https://github.com/Nir-J/ML-Projects (rama master, carpeta UNSW-Network_Packet_Classification)
+Fecha de descarga de la copia: 31 de octubre de 2026
+
+Fichero                         Registros  SHA-256
+UNSW_NB15_training-set.csv      175 341    bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa
+UNSW_NB15_testing-set.csv        82 332    734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559
+
+Las huellas coinciden con las de los ficheros de la distribución oficial. Para comprobarlas:
+  sha256sum UNSW_NB15_training-set.csv UNSW_NB15_testing-set.csv
+Coloque los ficheros en la carpeta indicada por la variable de entorno UNSW_DATA.

@@ -1,0 +1,176 @@
+{
+ "log": {
+  "train": [
+   [
+    "Registros iniciales",
+    175341
+   ],
+   [
+    "Valores no finitos",
+    0
+   ],
+   [
+    "Duplicados exactos",
+    67601
+   ],
+   [
+    "Vectores con etiquetas contradictorias",
+    8472
+   ],
+   [
+    "Registros finales",
+    99268
+   ]
+  ],
+  "test": [
+   [
+    "Registros iniciales",
+    82332
+   ],
+   [
+    "Valores no finitos",
+    0
+   ],
+   [
+    "Duplicados exactos",
+    26387
+   ],
+   [
+    "Vectores con etiquetas contradictorias",
+    2574
+   ],
+   [
+    "Vectores presentes en desarrollo",
+    953
+   ],
+   [
+    "Registros finales",
+    52418
+   ]
+  ]
+ },
+ "dist": [
+  {
+   "attack_cat": "Normal",
+   "train_ini": 56000,
+   "test_ini": 37000,
+   "train_fin": 51661,
+   "test_fin": 33756
+  },
+  {
+   "attack_cat": "Analysis",
+   "train_ini": 2000,
+   "test_ini": 677,
+   "train_fin": 393,
+   "test_fin": 58
+  },
+  {
+   "attack_cat": "Backdoor",
+   "train_ini": 1746,
+   "test_ini": 583,
+   "train_fin": 403,
+   "test_fin": 57
+  },
+  {
+   "attack_cat": "DoS",
+   "train_ini": 12264,
+   "test_ini": 4089,
+   "train_fin": 2477,
+   "test_fin": 1163
+  },
+  {
+   "attack_cat": "Exploits",
+   "train_ini": 33393,
+   "test_ini": 11132,
+   "train_fin": 18417,
+   "test_fin": 7041
+  },
+  {
+   "attack_cat": "Fuzzers",
+   "train_ini": 18184,
+   "test_ini": 6062,
+   "train_fin": 14602,
+   "test_fin": 4321
+  },
+  {
+   "attack_cat": "Generic",
+   "train_ini": 40000,
+   "test_ini": 18871,
+   "train_fin": 3904,
+   "test_fin": 3399
+  },
+  {
+   "attack_cat": "Reconnaissance",
+   "train_ini": 10491,
+   "test_ini": 3496,
+   "train_fin": 6209,
+   "test_fin": 2215
+  },
+  {
+   "attack_cat": "Shellcode",
+   "train_ini": 1133,
+   "test_ini": 378,
+   "train_fin": 1085,
+   "test_fin": 365
+  },
+  {
+   "attack_cat": "Worms",
+   "train_ini": 130,
+   "test_ini": 44,
+   "train_fin": 117,
+   "test_fin": 43
+  }
+ ],
+ "n_tun": 24817,
+ "n_est": 74451,
+ "n_features": 42,
+ "ttl": [
+  {
+   "sttl": 254,
+   "count": 43808,
+   "mean": 0.777232468955442
+  },
+  {
+   "sttl": 31,
+   "count": 39123,
+   "mean": 0.0
+  },
+  {
+   "sttl": 62,
+   "count": 15589,
+   "mean": 0.8693309384822632
+  },
+  {
+   "sttl": 0,
+   "count": 633,
+   "mean": 0.0
+  },
+  {
+   "sttl": 1,
+   "count": 61,
+   "mean": 0.0
+  },
+  {
+   "sttl": 63,
+   "count": 29,
+   "mean": 0.0
+  },
+  {
+   "sttl": 255,
+   "count": 8,
+   "mean": 0.75
+  },
+  {
+   "sttl": 64,
+   "count": 7,
+   "mean": 0.0
+  }
+ ],
+ "cat_levels": {
+  "proto": 105,
+  "service": 13,
+  "state": 9
+ },
+ "attack_rate_dev": 0.4795805294757626,
+ "attack_rate_test": 0.3560227402800565
+}

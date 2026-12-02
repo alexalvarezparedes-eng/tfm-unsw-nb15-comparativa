@@ -1,0 +1,8 @@
+LR_bin 15.9 0.8174141642707361 {'clf__C': np.float64(70.72114131472235)}
+LR_multi 111.5 0.5644875646323814 {'clf__C': np.float64(70.72114131472235)}
+MLP_bin 220.0 0.8354930756277246 {'clf__alpha': np.float64(0.00010821382910613992), 'clf__batch_size': 512, 'clf__hidden_layer_sizes': (256, 128, 64), 'clf__learning_rate_init': np.float64(0.00031519872951938895)}
+MLP_multi 363.0 0.6210209918746897 {'clf__alpha': np.float64(0.0014477786306928671), 'clf__batch_size': 1024, 'clf__hidden_layer_sizes': (256, 128, 64), 'clf__learning_rate_init': np.float64(0.007121996518301621)}
+RF_bin 483.1 0.84937621062271 {'clf__max_depth': None, 'clf__max_features': 0.5, 'clf__min_samples_leaf': 2, 'clf__n_estimators': 364}
+RF_multi 568.9 0.6586471376078865 {'clf__max_depth': None, 'clf__max_features': 0.5, 'clf__min_samples_leaf': 1, 'clf__n_estimators': 235}
+XGB_bin 94.8 0.8513781311157058 {'clf__colsample_bytree': np.float64(0.7117007403531848), 'clf__learning_rate': np.float64(0.03830785929574813), 'clf__max_depth': 10, 'clf__min_child_weight': np.float64(1.0166803740022867), 'clf__n_estimators': 238, 'clf__reg_lambda': np.float64(0.006242659053860571), 'clf__subsample': np.float64(0.88453678109946)}
+XGB_multi 743.2 0.6652747004479569 {'clf__colsample_bytree': np.float64(0.7117007403531848), 'clf__learning_rate': np.float64(0.03830785929574813), 'clf__max_depth': 10, 'clf__min_child_weight': np.float64(1.0166803740022867), 'clf__n_estimators': 238, 'clf__reg_lambda': np.float64(0.006242659053860571), 'clf__subsample': np.float64(0.88453678109946)}

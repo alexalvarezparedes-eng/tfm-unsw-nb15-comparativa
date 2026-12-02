@@ -1,0 +1,15 @@
+{
+ "official_raw_overlap": 0.10373852208132925,
+ "sin_limpieza": {
+  "n": 257673,
+  "n_train": 180371,
+  "n_test": 77302,
+  "overlap": 0.4433908566401904
+ },
+ "con_limpieza": {
+  "n": 151239,
+  "n_train": 105867,
+  "n_test": 45372,
+  "overlap": 0.0
+ }
+}

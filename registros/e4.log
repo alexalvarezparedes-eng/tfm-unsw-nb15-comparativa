@@ -1,0 +1,17 @@
+sin_limpieza LR bin 20.9
+sin_limpieza RF bin 188.2
+sin_limpieza XGB bin 7.3
+sin_limpieza MLP bin 125.1
+sin_limpieza LR multi 102.1
+sin_limpieza RF multi 149.7
+sin_limpieza XGB multi 71.5
+sin_limpieza MLP multi 83.4
+con_limpieza LR bin 13.9
+con_limpieza RF bin 139.4
+con_limpieza XGB bin 5.7
+con_limpieza MLP bin 56.6
+con_limpieza LR multi 52.4
+con_limpieza RF multi 103.9
+con_limpieza XGB multi 49.1
+con_limpieza MLP multi 41.6
+{'official_raw_overlap': 0.10373852208132925, 'sin_limpieza': {'n': 257673, 'n_train': 180371, 'n_test': 77302, 'overlap': 0.4433908566401904}, 'con_limpieza': {'n': 151239, 'n_train': 105867, 'n_test': 45372, 'overlap': 0.0}}

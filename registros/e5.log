@@ -1,0 +1,64 @@
+LR_bin k 1 0.6122
+LR_bin k 2 0.4602
+LR_bin k 3 0.5234
+LR_bin k 5 0.7921
+LR_bin k 10 0.8098
+LR_bin k 15 0.8058
+LR_bin k 20 0.8042
+LR_bin full 0.8109 k* 5 test_k 0.5686 noTTL val 0.7747 test 0.5303 top ['dttl', 'dbytes', 'sbytes', 'state', 'spkts']
+RF_bin k 1 0.7849
+RF_bin k 2 0.787
+RF_bin k 3 0.8007
+RF_bin k 5 0.8245
+RF_bin k 10 0.8643
+RF_bin k 15 0.87
+RF_bin k 20 0.872
+RF_bin full 0.865 k* 10 test_k 0.6747 noTTL val 0.8659 test 0.6737 top ['sttl', 'ct_dst_src_ltm', 'ct_srv_dst', 'service', 'dmean']
+XGB_bin k 1 0.7849
+XGB_bin k 2 0.7822
+XGB_bin k 3 0.8038
+XGB_bin k 5 0.8228
+XGB_bin k 10 0.861
+XGB_bin k 15 0.864
+XGB_bin k 20 0.8655
+XGB_bin full 0.8643 k* 10 test_k 0.6838 noTTL val 0.8656 test 0.6841 top ['sttl', 'ct_srv_dst', 'dmean', 'ct_state_ttl', 'ct_srv_src']
+MLP_bin k 1 0.7889
+MLP_bin k 2 0.7947
+MLP_bin k 3 0.7987
+MLP_bin k 5 0.8064
+MLP_bin k 10 0.8212
+MLP_bin k 15 0.8314
+MLP_bin k 20 0.8386
+MLP_bin full 0.8397 k* 10 test_k 0.5956 noTTL val 0.8395 test 0.6475 top ['ct_state_ttl', 'dttl', 'dmean', 'sttl', 'dloss']
+LR_multi k 1 0.1364
+LR_multi k 2 0.1361
+LR_multi k 3 0.1698
+LR_multi k 5 0.2417
+LR_multi k 10 0.3024
+LR_multi k 15 0.3844
+LR_multi k 20 0.414
+LR_multi full 0.5422 k* 42 test_k 0.4111 noTTL val 0.5227 test 0.3828 top ['dttl', 'spkts', 'state', 'sjit', 'sinpkt']
+RF_multi k 1 0.2065
+RF_multi k 2 0.5934
+RF_multi k 3 0.6408
+RF_multi k 5 0.735
+RF_multi k 10 0.7653
+RF_multi k 15 0.7589
+RF_multi k 20 0.7466
+RF_multi full 0.7444 k* 5 test_k 0.625 noTTL val 0.7335 test 0.578 top ['sttl', 'sbytes', 'service', 'smean', 'dbytes']
+XGB_multi k 1 0.2065
+XGB_multi k 2 0.4661
+XGB_multi k 3 0.6074
+XGB_multi k 5 0.7
+XGB_multi k 10 0.7548
+XGB_multi k 15 0.7287
+XGB_multi k 20 0.7298
+XGB_multi full 0.7321 k* 10 test_k 0.6271 noTTL val 0.7031 test 0.5788 top ['sttl', 'sbytes', 'smean', 'service', 'dmean']
+MLP_multi k 1 0.2059
+MLP_multi k 2 0.3761
+MLP_multi k 3 0.4273
+MLP_multi k 5 0.5386
+MLP_multi k 10 0.5744
+MLP_multi k 15 0.6066
+MLP_multi k 20 0.6299
+MLP_multi full 0.6404 k* 20 test_k 0.5081 noTTL val 0.6162 test 0.4739 top ['sttl', 'smean', 'service', 'sbytes', 'dloss']
