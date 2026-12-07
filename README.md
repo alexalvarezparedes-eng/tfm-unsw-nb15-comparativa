@@ -40,6 +40,7 @@ Orden de ejecución (desde la carpeta codigo/):
        UNSW_RES=<res_v2> python3 e2b_ampliacion.py
        UNSW_RES=<res_v2> python3 e3_evaluacion.py test
  13. referencia_sttl.py y referencia_mayoritaria.py   referencias del apartado 5.3.6
+     recuento_duplicados.py   duplicados según su definición (apartado 6.2); escribe duplicados.json
  14. verificacion.py           comprobación de recuentos y probabilidades
  15. analisis_v2.py            análisis de E2b y E6-E9 (variables UNSW_RES, UNSW_RES_SINTTL, UNSW_RES_V2)
  16. fig_*.py                  figuras (carpeta de salida: UNSW_FIG)
