@@ -30,7 +30,7 @@ box(1, 20, 22, 11, "Validación interna", "desarrollo 80/20\nE5 y E6", dark=Fals
 arrow(33, 40, 16, 31)
 # prueba
 box(1, 3, 20, 12, "Prueba\noficial", "82 332 flujos\n(E9: sin limpiar)")
-box(62, 3, 36, 12, "Prueba (limpia)", "52 418 flujos · evaluación única\nE3-A, E5, E6 y E8")
+box(62, 3, 36, 12, "Prueba (limpia)", "52 418 flujos · evaluación principal\nE3-A y E5; diagnósticos E2b, E6, E8 y E9")
 arrow(21, 9, 62, 9, "E1: limpieza y retirada de\n953 vectores presentes en desarrollo", ly=-3.6)
 arrow(51, 25.5, 80, 15, "modelos entrenados", lx=7, ly=2.5)
 ax.add_patch(FancyArrowPatch((80, 34.5), (80, 15.2), arrowstyle="-", color="#BBBBBB", lw=1.0, linestyle=(0, (3, 3))))
